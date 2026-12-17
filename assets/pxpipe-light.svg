@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="164" viewBox="0 0 440 164">
   <style>
-    .soft{fill:#161b1f} .muted{fill:#545d65} .dim{fill:#828c94} .acc{fill:#0f5e74}
+    .soft{fill:#1f2328} .muted{fill:#59636e} .dim{fill:#818b98} .acc{fill:#0f5e74}
     .serif{font-family:'Newsreader','Iowan Old Style','Charter',Georgia,serif}
     .sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
     .mono{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace}
   </style>
-  <rect x="0.5" y="0.5" width="439" height="163" rx="12" fill="#f6f8f9" stroke="#cdd4d9"/>
+  <rect x="0.5" y="0.5" width="439" height="163" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
   <text x="24" y="40" class="serif soft" font-size="21" letter-spacing="-0.3">pxpipe</text>
   <text x="416" y="38" text-anchor="end" class="mono acc" font-size="10.5" letter-spacing="1.5">OPEN SOURCE</text>
   <text x="24" y="62" class="sans dim" font-size="13">open source · merged</text>
   <text x="24" y="92" class="sans muted" font-size="13.5">fixed a tokenizer mix-up in a tool that cuts ai</text>
   <text x="24" y="112" class="sans muted" font-size="13.5">token cost, with regression tests.</text>
-  <path d="M24 128 H416" stroke="#cdd4d9"/>
+  <path d="M24 128 H416" stroke="#d1d9e0"/>
   <text x="24" y="148" class="mono dim" font-size="10.5">typescript · cloudflare workers · vitest</text>
 </svg>
