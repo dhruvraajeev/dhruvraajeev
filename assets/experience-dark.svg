@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="254" viewBox="0 0 900 254">
+  <style>
+    .soft{fill:#f4f4f5} .muted{fill:#9ca3af} .dim{fill:#71717a} .acc{fill:#38a9e0}
+    .serif{font-family:'Newsreader','Iowan Old Style','Charter',Georgia,serif}
+    .sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+    .mono{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace}
+  </style>
+  <rect x="0.5" y="0.5" width="899" height="253" rx="12" fill="#0f0f12" stroke="#27272a"/>
+  <text x="32" y="36" class="mono acc" font-size="11" letter-spacing="2.5">EXPERIENCE</text>
+  <text x="32" y="78" class="serif soft" font-size="18">amd<tspan class="sans muted" font-size="14">  ·  system design engineer co-op (incoming)</tspan></text>
+  <text x="868" y="77" text-anchor="end" class="mono dim" font-size="11">jan 2027 – aug 2027</text>
+  <text x="32" y="100" class="sans muted" font-size="13.5">pre- and post-silicon debug and validation with the datacenter gpu team in austin, tx.</text>
+  <path d="M32 118 H868" stroke="#27272a"/>
+  <text x="32" y="144" class="serif soft" font-size="18">maroon fund<tspan class="sans muted" font-size="14">  ·  quantitative developer</tspan></text>
+  <text x="868" y="143" text-anchor="end" class="mono dim" font-size="11">jan 2026 – present</text>
+  <text x="32" y="166" class="sans muted" font-size="13.5">backtesting pipeline with day-by-day trade simulation for a $70k+ aum student fund.</text>
+  <path d="M32 184 H868" stroke="#27272a"/>
+  <text x="32" y="210" class="serif soft" font-size="18">arytic<tspan class="sans muted" font-size="14">  ·  software development intern</tspan></text>
+  <text x="868" y="209" text-anchor="end" class="mono dim" font-size="11">jul 2025 – nov 2025</text>
+  <text x="32" y="232" class="sans muted" font-size="13.5">python resume parser and semantic search in pinecone using hugging face embeddings.</text>
+</svg>
