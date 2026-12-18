@@ -1,7 +1,5 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhruvraajeev/dhruvraajeev/295524f888dae2ce3fa72d628057dcffe999632d/assets/header-dark.svg"><img src="https://raw.githubusercontent.com/dhruvraajeev/dhruvraajeev/295524f888dae2ce3fa72d628057dcffe999632d/assets/header-light.svg" alt="dhruv raajeev · inference infrastructure, full-stack engineering, systems validation · incoming system design engineer co-op at amd" width="100%"></picture>
 
-computer science @ texas a&m, class of 2028. i work across inference infrastructure, full-stack engineering, and systems validation.
-
 [website](https://dhruvraajeev.dhruvr.workers.dev/) · [linkedin](https://www.linkedin.com/in/dhruv-r-0a244a2b2/) · [resume](https://dhruvraajeev.dhruvr.workers.dev/resume.pdf) · [email](mailto:dhruv.raajeev@outlook.com)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhruvraajeev/dhruvraajeev/295524f888dae2ce3fa72d628057dcffe999632d/assets/experience-dark.svg"><img src="https://raw.githubusercontent.com/dhruvraajeev/dhruvraajeev/295524f888dae2ce3fa72d628057dcffe999632d/assets/experience-light.svg" alt="experience: amd system design engineer co-op (incoming, jan–aug 2027); maroon fund quantitative developer; arytic software development intern." width="100%"></picture>
